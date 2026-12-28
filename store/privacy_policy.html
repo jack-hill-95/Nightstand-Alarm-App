@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Nightstand Alarm Clock</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0c0a08;
+      --card: #16120e;
+      --border: #2c231b;
+      --text: #f3e9df;
+      --muted: #b8a390;
+      --accent: #e8b482;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #faf7f4;
+        --card: #ffffff;
+        --border: #e6dcd2;
+        --text: #221a14;
+        --muted: #665548;
+        --accent: #9a5b25;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem 2.25rem;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      color: var(--accent);
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      margin-top: 1.9rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.12em 0.35em;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    @media (max-width: 600px) {
+      main { padding: 1.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Nightstand Alarm Clock</h1>
+    <div class="meta">
+      <div><strong>Effective Date:</strong> December 28, 2026</div>
+      <div><strong>Developer:</strong> Jack</div>
+      <div><strong>Application ID:</strong> <code>com.jack.nightstandalarm</code></div>
+      <div><strong>Contact:</strong> <a href="mailto:hill.jack.c@gmail.com">Hill.Jack.C@gmail.com</a></div>
+    </div>
+
+    <h2>Overview</h2>
+    <p>
+      Nightstand Alarm Clock is designed to be completely private and offline.
+      <strong>We do not collect, store, transmit, or share any personal information or usage data.</strong>
+    </p>
+
+    <h2>Data Collection and Sharing</h2>
+    <ul>
+      <li><strong>No Personal Data Collected:</strong> Nightstand Alarm Clock does not ask for your name, email address, location, contacts, or any account credentials.</li>
+      <li><strong>No Analytics, Advertising, or Third-Party SDKs:</strong> The app contains no ads, no analytics trackers, and no third-party telemetry libraries.</li>
+      <li><strong>No Internet Access:</strong> Nightstand Alarm Clock does not request the Android <code>INTERNET</code> permission and never sends data off your device.</li>
+    </ul>
+
+    <h2>Local Data Stored on Your Device</h2>
+    <p>To work as an alarm clock and bedside display, the app stores only your own configuration locally on your device:</p>
+    <ul>
+      <li><strong>Alarms</strong> (time, repeat days, label, volume, fade-in duration, snooze settings, and sleep timer options), stored in a local on-device database.</li>
+      <li><strong>Display preferences</strong> (UI scale, default nightstand clock orientation, and OLED burn-in protection setting), stored in local Android preferences.</li>
+    </ul>
+    <p>
+      This data never leaves your device unless you have Android's built-in system backup enabled in your device settings,
+      which is controlled entirely by you and Android/Google. Uninstalling the app removes its local storage from your device.
+    </p>
+
+    <h2>Permissions Used</h2>
+    <p>Nightstand Alarm Clock requests only the minimum Android permissions needed for alarm and sleep-sound functionality:</p>
+    <ul>
+      <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code> on Android 12 and below):</strong> Ensures alarms ring at the exact time you set.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>) &amp; Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>):</strong> Displays the ringing alarm screen over the lock screen and shows active sleep-timer controls.</li>
+      <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Keeps user-initiated white/pink noise sleep timers and gentle fade-in alarm audio playing reliably while the screen is dimmed or locked.</li>
+      <li><strong>Wake Lock (<code>WAKE_LOCK</code>) &amp; Vibration (<code>VIBRATE</code>):</strong> Wakes the device when an alarm triggers and vibrates if enabled.</li>
+      <li><strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Automatically reschedules your saved alarms after your phone restarts.</li>
+    </ul>
+    <p>
+      The app also reads your device's charging status and battery level locally in real time (no special permission required)
+      solely to show the optional "Not charging" alert while Nightstand mode is open. This information is never logged or stored.
+    </p>
+
+    <h2>Children's Privacy</h2>
+    <p>
+      Because Nightstand Alarm Clock collects no personal information from anyone, it does not knowingly collect personal
+      information from children under 13 (or the applicable age in your jurisdiction).
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      If the app's privacy practices ever change in a future update, this Privacy Policy will be updated with a new effective
+      date before the update is published.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact
+      <a href="mailto:REPLACE_WITH_YOUR_EMAIL@example.com">REPLACE_WITH_YOUR_EMAIL@example.com</a>.
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin/
+
+# Signing keystores & secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pepk
+key.properties
+
+# Release bundles & APKs (upload via GitHub Releases / Play Console instead)
+/app/release/
+*.aab
+*.apk
+
+# Local scratch & audit output
+/.scratch/
+

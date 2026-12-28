@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left and right feet -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39.5,70.5 L36.0,74.2 M68.5,70.5 L72.0,74.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Twin alarm bells -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.2,40.4 A26,26 0 0,1 43.3,32.3 M64.7,32.3 A26,26 0 0,1 74.8,40.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.0" />
+
+    <!-- Clock outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,35.2 A20.8,20.8 0 1,0 54,76.8 A20.8,20.8 0 1,0 54,35.2 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.2" />
+
+    <!-- Cardinal ticks -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,39.4 L54,41.6 M70.6,56 L68.4,56 M54,72.6 L54,70.4 M37.4,56 L39.6,56"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+
+    <!-- Crescent moon detail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54.29,62.31 A2.9,2.9 0 1,0 56.39,66.83 A2.5,2.5 0 0,1 54.29,62.31 Z" />
+
+    <!-- Clock hands -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,56 L46.2,51.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,56 L64.2,49.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+
+    <!-- Center hub dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,53.6 A2.4,2.4 0 1,0 54,58.4 A2.4,2.4 0 1,0 54,53.6 Z" />
+</vector>

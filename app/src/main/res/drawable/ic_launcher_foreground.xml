@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft warm ambient glow behind the nightstand clock -->
+    <path android:pathData="M54,22 A34,34 0 1,0 54,90 A34,34 0 1,0 54,22 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="56"
+                android:gradientRadius="34"
+                android:type="radial">
+                <item
+                    android:color="#3AE8B482"
+                    android:offset="0.0" />
+                <item
+                    android:color="#1AE8B482"
+                    android:offset="0.55" />
+                <item
+                    android:color="#00E8B482"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Clock dial dark warm fill -->
+    <path android:pathData="M54,35.5 A20.5,20.5 0 1,0 54,76.5 A20.5,20.5 0 1,0 54,35.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="52"
+                android:gradientRadius="22"
+                android:type="radial">
+                <item
+                    android:color="#231A13"
+                    android:offset="0.0" />
+                <item
+                    android:color="#120E0B"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left and right nightstand clock feet -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39.5,70.5 L36.0,74.2"
+        android:strokeColor="#C69568"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68.5,70.5 L72.0,74.2"
+        android:strokeColor="#C69568"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Twin alarm bells (top-left and top-right rounded arcs) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.2,40.4 A26,26 0 0,1 43.3,32.3"
+        android:strokeColor="#E8B482"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64.7,32.3 A26,26 0 0,1 74.8,40.4"
+        android:strokeColor="#E8B482"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.0" />
+
+    <!-- Clock outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,35.2 A20.8,20.8 0 1,0 54,76.8 A20.8,20.8 0 1,0 54,35.2 Z"
+        android:strokeColor="#E8B482"
+        android:strokeWidth="3.2" />
+
+    <!-- Subtle cardinal hour markers (12, 3, 6, 9) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,39.4 L54,41.6 M70.6,56 L68.4,56 M54,72.6 L54,70.4 M37.4,56 L39.6,56"
+        android:strokeColor="#9C7654"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+
+    <!-- Crescent moon detail in lower dial -->
+    <path
+        android:fillColor="#C49468"
+        android:pathData="M54.29,62.31 A2.9,2.9 0 1,0 56.39,66.83 A2.5,2.5 0 0,1 54.29,62.31 Z" />
+
+    <!-- Clock hands (classic 10:10 position) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,56 L46.2,51.0"
+        android:strokeColor="#F7D3AD"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,56 L64.2,49.4"
+        android:strokeColor="#F7D3AD"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+
+    <!-- Center hub dot -->
+    <path
+        android:fillColor="#F7D3AD"
+        android:pathData="M54,53.6 A2.4,2.4 0 1,0 54,58.4 A2.4,2.4 0 1,0 54,53.6 Z" />
+    <path
+        android:fillColor="#18120E"
+        android:pathData="M54,55.1 A0.9,0.9 0 1,0 54,56.9 A0.9,0.9 0 1,0 54,55.1 Z" />
+</vector>
